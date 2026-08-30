@@ -5,7 +5,7 @@ VENV_DIR=.venv
 PYTHON=$(VENV_DIR)/bin/python3
 PIP=$(VENV_DIR)/bin/pip
 
-.PHONY: venv install test test-python clean release-patch release-minor release-major
+.PHONY: venv install test test-python clean release-patch release-minor release-major help
 
 # Create a Python virtual environment using uv
 venv:
