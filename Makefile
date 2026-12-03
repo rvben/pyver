@@ -12,7 +12,7 @@ venv:
 	uv venv $(VENV_DIR)
 
 # Install required Python dependencies in the venv
-install: venv
+install:
 	uv sync
 
 # Run Go tests using Go-native implementation (default)
